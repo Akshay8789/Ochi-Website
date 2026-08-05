@@ -15,4 +15,12 @@ The goal of this build was to replicate Ochi’s elegant motion design and layou
 
 - Built with React, Tailwind CSS, and animation-ready structure
 
+---
 
+## 👨‍💻 Author
+
+**Akshay Rajput**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/akshay-rajput-302121279)
+
+---
