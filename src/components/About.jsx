@@ -34,10 +34,10 @@ const About = () => {
         <div className='pr-[120px] pt-[140px]'>
           <span className='font-[Neue_Montreal]'>S:</span>
           <br />
-          <a className='underline font-[Neue_Montreal]'>Instagram</a><br />
-          <a className='underline font-[Neue_Montreal]'>Behance</a><br />
-          <a className='underline font-[Neue_Montreal]'>Facebook</a><br />
-          <a className='underline font-[Neue_Montreal]'>Linkedin</a>
+          <a className='underline font-[Neue_Montreal]' target="_blank" rel="noopener noreferrer" href="#">Instagram</a><br />
+          <a className='underline font-[Neue_Montreal]' target="_blank" rel="noopener noreferrer" href="#">Behance</a><br />
+          <a className='underline font-[Neue_Montreal]' target="_blank" rel="noopener noreferrer" href="#">Facebook</a><br />
+          <a className='underline font-[Neue_Montreal]' target="_blank" rel="noopener noreferrer" href="#">Linkedin</a>
         </div>
 
       </div>

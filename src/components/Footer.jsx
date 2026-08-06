@@ -19,10 +19,10 @@ const Footer = () => {
                         <div className='first h-[20vh] '>
 
                             <p className='mb-2'>S:</p>
-                            <a className='block ' href="">Instagram</a>
-                            <a className='block ' href="">Behance</a>
-                            <a className='block ' href="">Facebook</a>
-                            <a className='block ' href="">Linkedin</a>
+                            <a className='block ' href="" target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <a className='block ' href="" target="_blank" rel="noopener noreferrer">Behance</a>
+                            <a className='block ' href="" target="_blank" rel="noopener noreferrer">Facebook</a>
+                            <a className='block ' href="" target="_blank" rel="noopener noreferrer">Linkedin</a>
 
                         </div>
                         <div ></div>
