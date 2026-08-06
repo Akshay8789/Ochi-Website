@@ -22,7 +22,7 @@ const FeatureCard = ({ data, index }) => {
 
           {data.middle.split("").map((item, index) => (
 
-            <motion.span initial={{ y: "100%" }} animate={isHovering ? ({ y: "0" }) : ({ y: "100%" })} transition={{ ease: [0, 0.55, 0.45, 1], delay: index*0.05 }} className="inline-block">{item}</motion.span>
+            <motion.span key={index} initial={{ y: "100%" }} animate={isHovering ? ({ y: "0" }) : ({ y: "100%" })} transition={{ ease: [0, 0.55, 0.45, 1], delay: index*0.05 }} className="inline-block">{item}</motion.span>
 
           )
           )}

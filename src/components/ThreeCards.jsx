@@ -30,7 +30,7 @@ const ThreeCards = () => {
     <div className='w-full h-full'>
       <div className='px-13 pt-24 flex gap-1'>
         {data.map((items,index)=>(
-          <ExtraThreeCards  data={items} index={index}  />
+          <ExtraThreeCards key={items.id} data={items} index={index}  />
 
         ))}
       </div>

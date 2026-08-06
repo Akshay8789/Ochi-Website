@@ -122,7 +122,7 @@ const FeaturedProjects = () => {
       <div className='mt-[14px] px-13 grid grid-cols-1 sm:grid-cols-2 gap-4'>
 
         {data.map((items, index) => (
-          <FeatureCard data={items} index={index} />
+          <FeatureCard key={items.id} data={items} index={index} />
         ))}
 
       </div>
