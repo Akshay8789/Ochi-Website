@@ -14,7 +14,7 @@ const Navbar = () => {
       </div>
       <div className='flex gap-2'>
         {["Services", "Our Work", "About us", "Insights", "Contact us"].map((items, index) => (
-          <a key={index} className={`relative w-20 h-10 overflow-hidden Capitalize font-light cursor-pointer group ${index == 4 && 'ml-62'}`}>
+          <a key={index} href="#" className={`relative w-20 h-10 overflow-hidden Capitalize font-light cursor-pointer group ${index == 4 && 'ml-62'}`}>
 
             <span className="font-[Neue_montreal] text-md absolute w-full h-full flex items-center justify-center transition-transform duration-500 group-hover:-translate-y-full">
               {items}
