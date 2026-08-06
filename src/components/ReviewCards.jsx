@@ -11,7 +11,7 @@ const ReviewCards = ({ data, index, activeID, setActiveID }) => {
   }
 
   return (
-    <div className=' border-b-1 border-zinc-400'>
+    <div className=' border-b border-zinc-400'>
 
       <div className='px-13 py-3 flex items-center justify-between'>
         <div className='w-[10%]'>

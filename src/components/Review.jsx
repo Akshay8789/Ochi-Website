@@ -87,7 +87,7 @@ const Review = () => {
   return (
     <div className='w-full h-fit'>
 
-      <h1 className='text-[53px] font-[Neue_Montreal] px-13 mt-[11vh] pb-6 border-b-1 border-zinc-400 '>Clients' reviews</h1>
+      <h1 className='text-[53px] font-[Neue_Montreal] px-13 mt-[11vh] pb-6 border-b border-zinc-400 '>Clients' reviews</h1>
 
       {data.map((items, index) => (
         <ReviewCards data={items} index={index}

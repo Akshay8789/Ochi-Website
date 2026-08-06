@@ -50,7 +50,7 @@ const App = () => {
           <ReadyToStart />
         </div>
 
-        <div className='relative z-99'>
+        <div className='relative z-[99]'>
           <Footer />
         </div>
 

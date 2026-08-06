@@ -27,7 +27,7 @@ const Landing = () => {
                 </div>
                 <h1 className='text-9xl leading-[0.75] font-[Founders_Grotesk]'>PRESENTATIONS</h1>
             </div>
-            <div className='border-t-1 border-zinc-400 mt-[230px]'></div>
+            <div className='border-t border-zinc-400 mt-[230px]'></div>
             <div className='flex justify-between px-13 mt-4  text-sm'>
                 {["For public and private companies", "From the first pitch to IPO"].map((items, index) => (
                     <span key={index} className='font-[Neue_Montreal]' >{items}</span>

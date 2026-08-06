@@ -43,7 +43,7 @@ const FeatureCard = ({ data, index }) => {
       </div>
       <div>
         {data.btn.map((btn, id) => (
-          <button key={id} className='border mr-2 px-3 uppercase font-[Neue_Montreal] text-14px py-1 mt-4 rounded-2xl'>{btn}</button>
+          <button key={id} className='border mr-2 px-3 uppercase font-[Neue_Montreal] text-[14px] py-1 mt-4 rounded-2xl'>{btn}</button>
 
         ))}
 

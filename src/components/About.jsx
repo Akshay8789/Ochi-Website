@@ -5,7 +5,7 @@ const About = () => {
   return (
     <div   className='w-screen bg-[#CEEA67] rounded-t-3xl rounded-b-xl'>
 
-      <div className='border-b-1 border-zinc-500 px-13'>
+      <div className='border-b border-zinc-500 px-13'>
         <p className='font-[Neue_Montreal] pt-[11vh] pr-[11vw] pb-[7vh] font-normal text-[53px] leading-[53px]'>
           Ochi is a strategic presentation agency for forward-thinking businesses that need to{' '}
           <span className='underline'>
@@ -15,7 +15,7 @@ const About = () => {
       </div>
 
       {/* next div */}
-      <div className='w-full flex justify-between border-b-1 border-zinc-500 px-13 mt-3 pb-[120px] '>
+      <div className='w-full flex justify-between border-b border-zinc-500 px-13 mt-3 pb-[120px] '>
 
         <div className='w-[250vw] '>
           <span>What you can expect:</span>

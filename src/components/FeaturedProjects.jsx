@@ -115,7 +115,7 @@ const FeaturedProjects = () => {
 
   return (
     <div className='w-full h-fit  '>
-      <div className='pt-[140px] text-6xl px-13 border-b-1 border-zinc-400 font-[Neue_Montreal] pb-10'>
+      <div className='pt-[140px] text-6xl px-13 border-b border-zinc-400 font-[Neue_Montreal] pb-10'>
         Featured projects
       </div>
 
